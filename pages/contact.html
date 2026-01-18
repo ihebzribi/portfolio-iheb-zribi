@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mon Site Personnel</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="parcours.html"><i class="fas fa-graduation-cap"></i> Parcours</a></li>
+                <li><a href="competences.html"><i class="fas fa-code"></i> Compétences</a></li>
+                <li><a href="stages.html"><i class="fas fa-briefcase"></i> Stages</a></li>
+                <li><a href="manifestations.html"><i class="fas fa-calendar-alt"></i> Manifestations</a></li>
+                <li><a href="matieres.html"><i class="fas fa-book"></i> Matières</a></li>
+                <li><a href="passions.html"><i class="fas fa-heart"></i> Passions</a></li>
+                <li><a href="quizz.html"><i class="fas fa-question-circle"></i> Quizz</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="temoignage.html"><i class="fas fa-comment"></i> Témoignage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contactez-moi</h1>
+        <p class="text-center">N'hésitez pas à me contacter pour toute question, proposition de projet ou collaboration. Je serai ravi de vous répondre !</p>
+
+        <section>
+            <div class="grid">
+                <article class="card">
+                    <h2><i class="fas fa-envelope"></i> Email</h2>
+                    <p><a href="mailto:ihebzribi20@gmail.com" class="contact-link">ihebzribi20@gmail.com</a></p>
+                </article>
+
+                <article class="card">
+                    <h2><i class="fas fa-phone"></i> Téléphone</h2>
+                    <p><a href="tel:+21623020144" class="contact-link">+216 23 020 144</a></p>
+                </article>
+
+                <article class="card">
+                    <h2><i class="fas fa-map-marker-alt"></i> Adresse</h2>
+                    <p>Route Taniour km 5, Sfax, Tunisie</p>
+                </article>
+
+                <article class="card">
+                    <h2><i class="fab fa-linkedin"></i> LinkedIn</h2>
+                    <p><a href="https://www.linkedin.com/in/iheb-zribi" target="_blank" class="contact-link">www.linkedin.com/in/iheb-zribi</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Formulaire de Contact</h2>
+            <div id="messageDiv"></div>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="nom">Nom complet *</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" placeholder="Ex: +216 XX XXX XXX">
+                </div>
+
+                <div class="form-group">
+                    <label for="sujet">Sujet *</label>
+                    <select id="sujet" name="sujet" required>
+                        <option value="">Sélectionnez un sujet</option>
+                        <option value="question">Question générale</option>
+                        <option value="projet">Proposition de projet</option>
+                        <option value="collaboration">Collaboration</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Votre message (minimum 10 caractères)"></textarea>
+                </div>
+
+                <div class="button-center">
+                    <button type="submit"><i class="fas fa-paper-plane"></i> Envoyer le message</button>
+                </div>
+            </form>
+        </section>
+
+       
+    </main>
+
+  
+
+    <script src="../js/contact.js"></script>
+</body>
+</html>
